@@ -27,11 +27,10 @@ masthead_title           : # overrides the website title displayed in the masthe
 # breadcrumbs            : false # true, false (default)
 description: >-
   Velkommen til Grindsted Jagtforening.
-repository: grindstedjagtforening/website
+repository: grindstedjagtforening/grindstedjagtforening.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://grindstedjagtforening.dk"
 show_downloads: false
-minimal_mistakes_skin: default
 email: postmaster@grindstedjagtforening.dk
 
 # Build settings
@@ -40,9 +39,6 @@ theme: minimal-mistakes-jekyll
 minimal_mistakes_skin: "dirt" #"default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 timezone: Europe/Copenhagen
-include:
-  - _pages
-
 locale: da-DK
 
 # Reading Files
@@ -81,7 +77,6 @@ markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
 # Conversion
-markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
@@ -180,31 +175,30 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  sourcemap: never
+  # The theme's Sass predates Dart Sass 2/3; hide its deprecation noise in build logs
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, if-function, slash-div, color-functions]
 
 
 # Outputting
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/New_York # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins (previously gems:)
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
-  - jemoji
   - jekyll-include-cache
 
 # mimic GitHub Pages with --safe
 whitelist:
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
-  - jemoji
   - jekyll-include-cache
 
 

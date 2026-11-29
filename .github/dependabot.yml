@@ -1,0 +1,11 @@
+# Opens a PR when a GitHub Action used by the workflows gets a new version,
+# so the Pages build doesn't silently break on deprecated actions again.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

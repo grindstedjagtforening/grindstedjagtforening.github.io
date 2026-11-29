@@ -1,1 +1,6 @@
 _site
+*.swp
+.jekyll-cache/
+.sass-cache/
+vendor/
+.bundle/

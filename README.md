@@ -2,10 +2,13 @@
 
 This repo contains the main github pages for Grindsted Jagtforening
 
-## Running in dev container
+## Running locally
 
-In the `root` folder run 
+The Ruby version is set in `.tool-versions` (read by both [mise](https://mise.jdx.dev) and the GitHub Actions build).
+
 ```Shell
+mise install
+bundle install
 bundle exec jekyll serve --livereload
 ```
 
