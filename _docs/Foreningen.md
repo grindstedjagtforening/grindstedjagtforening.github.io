@@ -13,7 +13,7 @@ Kurset henvender sig til jæger og lystfisker eller til alle der gerne vil lave 
 Det kan også være at de gode gamle køkkenknive trænger til nye skæfter.   
 Der er indkøbt maskiner til slibning af skæfter så der er mere plads.
 Tilmelding til Heino. 2244 0300. Betaling til Mobilepay 46352.  
-[Knive fra tidligere kursus](/images/Knive 55.png)
+![Knive fra tidligere kursus](/images/Knive 55.png)
 ## Hundetræning
 Vinterdressur 2027:
 Til alle der har unge jagthunde og hunde, der endnu ikke er helt lydige, tilbyder vi fordressur med fokus pä lydighed og lettere apportering.   
