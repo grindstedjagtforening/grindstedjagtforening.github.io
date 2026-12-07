@@ -20,7 +20,7 @@ Til alle der har unge jagthunde og hunde, der endnu ikke er helt lydige, tilbyde
 Det foregår i den store ridehal, Nollundvej 116, Grindsted. Vi starter, mandag den 11. januar 2027 kl. 19.00 Derefter hver mandag til den 22. februar.    
 For at kunne tilrettelagge forløbet, beder vi derfor om bindende tilmelding samt forudbetaling pá Mobilepay: 61260.  
 Tilmelding til Michael mail: mn@uniq.dk eller 20 600 770.  
-pris 500,00 kr. som betales pá Mobilepay 61260 Noter venligst navn pä hund og ejer.   
+pris 500,00 kr. som betales pá Mobilepay 61260 Noter venligst navn på hund og ejer.   
 Deltagende hunde skal være vaccineret og have udvidet forsikring. (dokumentation medtages første aften).    
 Hilsen.   
 Hundeudvalget - Grindsted Jagtforening
