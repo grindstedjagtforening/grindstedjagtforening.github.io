@@ -33,11 +33,16 @@ Et årskort koster 500 kr.og gælder for en hel sæson (1.august 2026- 31.januar
 Vagn træffes på 5157 8740 og bor Sydtoften 81 i Grindsted og Kim træffes på 2773 1731 og bor Plougslundvej 183 i Billund 
 Årskort sælges kun til medlemmer med lokal tilknytning til Grindsted Jagtforening eller Billund Jagtforening. Årskortet skal medbringes under jagten og skal kunne fremvises hvis repræsentanter for BJF eller GJF anmoder om det. Der skal gives tilbagemelding om nedlagt vildt når sæsonen er forbi.    
 
+## Vigtigt
+Ombygningen af Lynghytten er blevet stærkt forsinket på grund af manglende godkendelse af etablering af dræn til sikring mod høj grundvandsniveau. Det var netop det høje grundvandsniveau vi havde for nogle år siden der ødelagde gulvkonstruktionen.
+
 ## Generalforsamling 2027
-Generalforsamlingen afholdes torsdag den 28. januar kl. 19,30 men da Lynghytten er under ombygning er stedet for generalforsamlingen ukendt i skrivende stund.   
-Som traditionen byder, vil jagtforeningen igen i 2027 invitere på spisning inden
-generalforsamlingen.    
-Indkomne forslag skal være formanden i hænde senest den 9. januar 2027.    
+Generalforsamlingen afholdes onsdag den 27. januar kl. 19,30.   
+
+Som traditionen byder, vil jagtforeningen igen i 2027 invitere på spisning kl 18:30 på Lamborghus inden generalforsamlingen. Tilmelding nødvendig til formanden senest tirsdag den 19. januar.    
+
+Indkomne forslag skal være formanden i hænde senest den 17. januar 2027.   
+
 Vi håber at se rigtig mange af foreningens medlemmer. Det er her du kan fremkomme med dine synspunkter og ideer til diskussion og inspiration.    
 Dagsorden ifølge vedtægterne:    
 Punkt 1. Valg af dirigent og stemmetæller.    
@@ -51,7 +56,5 @@ Punkt 8. Valg af udvalgsmedlemmer til Grindsted Jagtforenings Natur- og Vildtple
 Punkt 9. Valg af udvalgsmedlemmer til Grindsted Flugtskydningsudvalg.   
 Punkt 10. Valg af 2 revisorer og 1 revisorsuppleant.   
 Punkt 11. Eventuelt, herunder evt. uddeling af Aktivitetspokalen.   
-
-Alle vore medlemmer og famile ønskes en glædelig jul.   
 ## Natur og Vildtpleje
 Udvalget yder tilskud til vildtplantning og tilskud til udsætning af fasaner i 2027.  
