@@ -32,9 +32,10 @@ Punkt 11. Eventuelt, herunder evt. uddeling af Aktivitetspokalen.
 ## Flugtskydningsbanen    
 Flugtskydningsbanen har ikke flere aktiviteter i år. Der startes i februar med træning om lørdagen.
 ## Knivkursus 2027
-Der starter et nyt kursus op den 6. januar. Det er igen på Vestre Skole. Tilmelding til Heino. 2244 0300.     
+Der starter et nyt kursus op den 6. januar. Få ledige pladser, tilmeld dig nu. Det er igen på Vestre Skole. Tilmelding til Heino. 2244 0300.     
 Kurset henvender sig til jæger og lystfisker eller til alle der gerne vil lave sin helt personlige kniv og skede.   
-Det kan også være at de gode gamle køkkenknive trænger til nye skæfter.   
+Det kan også være at de gode gamle køkkenknive trænger til nye skæfter.  
+Hjælp til udvælgelse af kniv og skæftemateriale og kyndig hjælp hele vejen igennem til det færdige resultat.    
 Der er indkøbt maskiner til slibning af skæfter så der er mere plads.
 Tilmelding til Heino. 2244 0300. Betaling til Mobilepay 46352.  
 ![Knive fra tidligere kursus](/images/Knive55.jpg)
