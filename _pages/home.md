@@ -19,8 +19,8 @@ feature_row:
 
   - image_paths: /assets/Hjort2.png
     alt: "Tekst"
-    title: "Jagtforeningen 2027"
-    excerpt: "Vigtig ændret dato for generalforsamlingen"
+    title: "Vigtig ændret dato for generalforsamlingen"
+    excerpt: ""
     url: "/docs/Foreningen/"
     btn_class: "btn--primary"
     btn_label: "Kommende aktiviteter i GJF 2027" 
