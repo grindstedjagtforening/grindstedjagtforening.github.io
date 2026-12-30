@@ -6,7 +6,7 @@ last_modified_at: 2026-11-12T17:40:42-04:00
 toc: true
 ---
 
-## Vigtigt
+## Vigtigt - ændret dato for generalforsamlingen
 Ombygningen af Lynghytten er blevet stærkt forsinket på grund af manglende godkendelse af etablering af dræn til sikring mod høj grundvandsniveau. Det var netop det høje grundvandsniveau vi havde for nogle år siden der ødelagde gulvkonstruktionen.
 
 ## Generalforsamling 2027
